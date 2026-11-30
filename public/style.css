@@ -79,3 +79,13 @@ html {
     text-align: center;
     color: #252525;
 }
+
+#menu{
+    border-top: solid 5px black;
+    h2{
+        text-align: center;
+        color: #252525;
+        font-size: 2.5em;
+        margin-top: 5px;
+    }
+}
