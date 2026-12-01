@@ -30,8 +30,6 @@ html {
     margin-top: 0;
 }
 
-
-
 .hero{
     background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0)), url('img/pizza-hero.png');
     background-size: cover;
@@ -87,5 +85,21 @@ html {
         color: #252525;
         font-size: 2.5em;
         margin-top: 5px;
+    }
+    #special{
+        img{
+            padding-left: 15px;
+        }
+        #specText{
+            float:right;
+            width: 550px;
+            text-align: center;
+            #specTitle{
+                font-size: 2em;
+            }
+            #specInfo{
+                font-size: 1.5em;
+            }
+        }
     }
 }
