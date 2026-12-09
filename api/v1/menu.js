@@ -15,5 +15,24 @@ router.get('/menu', async (_, response) => {
     }
 });
 
+//get menu item by id
+router.get('/menu/:id', async (request, response) => {
+    const menuId = Number(request.params.id)
+    if (!Number.isSafeInteger(menuId) || menuId < 1) {
+        return response.status(400).send({ error: 'Invalid Menu ID' })
+    }
+
+    const collection = await getMenuCollection()
+    const foundMenuItem = await collection.findOne({
+        $or: [{ _id: menuId }, { id: menuId }]
+    })
+
+    if (!foundMenuItem) {
+        return response.status(404).send({ error: 'Menu item not found' })
+    }
+
+    response.send(foundMenuItem)
+})
+
 
 module.exports = router;
