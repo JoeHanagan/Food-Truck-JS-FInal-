@@ -59,7 +59,7 @@ const timeFormat = (input)=>{
 
 // Get events.json from local API
 const getEvents = async () => {
-    const url = '/api/v1/event';
+    const url = '/api/v1/events';
     const result = await fetch(url);
     const data = await result.json();
     return data;
@@ -76,7 +76,7 @@ const getEvents = async () => {
     const time = timeFormat(StartTime) + " - " + timeFormat(EndTime)
 
     event.innerHTML = `
-        <a href="">${Name}</a>
+        <a href="/api/v1/events/${_id}">${Name}</a>
         <h3>${time}</h3>
         <h3>${Date}</h3>
         <p>${Location}</p>
