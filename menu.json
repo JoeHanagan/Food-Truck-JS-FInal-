@@ -1,34 +1,34 @@
 [
     {
-        "_id": "1",
+        "_id": 1,
         "name": "Cheese",
         "description": "Our signature original crust with fresh mozzarella cheese",
         "price": "$8.00",
         "image": "https://momspublicstorage.blob.core.windows.net/content/moms/items/item14-317.jpeg"
     },
     {
-        "_id": "2",
+        "_id": 2,
         "name": "Sausage and Pepperoni",
         "description": "Our signature original crust with beef sausage spiced with italian herbs and our famous crisp-cupped pepperoni.",
         "price": "$9.00",
         "image": "https://momspublicstorage.blob.core.windows.net/content/moms/items/item147-136.jpeg"
     },
     {
-        "_id": "3",
+        "_id": 3,
         "name": "Meat lover's",
         "description": "Our original crust topped with mozzarella, beef sausage, pepperoni, julienne cut ham, and thick cut bacon",
         "price": "$9.50",
         "image": "https://momspublicstorage.blob.core.windows.net/content/moms/items/item4-987.jpeg"
     },
     {
-        "_id": "4",
+        "_id": 4,
         "name": "Supreme",
         "description": "Our signature original crust with green peppers, mushrooms, onions, pepperonis, and sausage",
         "price": "$9.50",
         "image": "https://momspublicstorage.blob.core.windows.net/content/moms/items/item3-788.jpeg"
     },
     {
-        "_id": "5",
+        "_id": 5,
         "name": "BBQ Chicken",
         "description": "Locally raised chicken breast, red onion, and homemade barbeque sauce on thin crust",
         "price": "$9.00",
